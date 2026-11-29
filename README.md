@@ -122,4 +122,4 @@ Workflow **Build IPA** собирает приложение при push в `mai
 
 ### Контакты
 TG - @usermime 
-@taygattt
+@taygatt
