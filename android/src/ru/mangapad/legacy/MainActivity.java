@@ -290,7 +290,7 @@ public final class MainActivity extends Activity {
             row(body, "Проверить соединение", "Проверка доступа к MangaLib через интернет", new Runnable() {
                 public void run() { checkConnection(); }
             });
-            setStatus("OldLib 0.1.0 · Тестовая версия · Android 2.3+");
+            setStatus("OldLib 0.1.1 · Тестовая версия · Android 2.3+");
         } else {
             for (int i = 0; i < results.length(); i++) {
                 final JSONObject item = results.optJSONObject(i); if (item == null) continue;

@@ -370,7 +370,7 @@ public final class LegacyHttp {
             if (path.indexOf('\r') >= 0 || path.indexOf('\n') >= 0) throw new IOException("Неверный адрес");
             String request = "GET " + path + " HTTP/1.1\r\nHost: " + host
                 + (port == 443 ? "" : ":" + port)
-                + "\r\nUser-Agent: Mozilla/5.0 (Linux; Android 2.3.3) OldLib/0.1.0\r\n"
+                + "\r\nUser-Agent: Mozilla/5.0 (Linux; Android 2.3.3) OldLib/0.1.1\r\n"
                 + "Site-Id: 1\r\nReferer: https://mangalib.me/\r\nOrigin: https://mangalib.me\r\n"
                 + "Accept: application/json, image/jpeg, image/png, */*\r\n"
                 + "Accept-Encoding: gzip\r\nConnection: keep-alive\r\n\r\n";

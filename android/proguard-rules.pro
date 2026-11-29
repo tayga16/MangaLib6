@@ -4,6 +4,7 @@
 # Keep API 10 references in their own class; API 9 must verify PageView safely.
 -keep class ru.mangapad.legacy.PageRegion { *; }
 -repackageclasses ru.mangapad.legacy.internal
+-keep,allowobfuscation enum org.bouncycastle.crypto.CryptoServicePurpose { *; }
 # JCA creates the explicitly registered implementations through public constructors.
 # Preserve SPI entry points while still allowing relocation away from Android's BC.
 -keepclassmembers,allowobfuscation class org.bouncycastle.** extends java.security.SignatureSpi { public <init>(); protected *; }
